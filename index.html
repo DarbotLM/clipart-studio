@@ -1,0 +1,184 @@
+---
+layout: null
+title: Clipart Studio SDK Wiki
+description: Complete single-file documentation for the Clipart Studio SVG gallery and evaluation SDK.
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  <script>
+    (() => {
+      const param = new URLSearchParams(window.location.search).get("clawpilotTheme");
+      const theme =
+        param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+      --cp-bg: #f7f4ef;
+      --cp-bg-elevated: #fcfbf8;
+      --cp-surface: #ffffff;
+      --cp-surface-soft: #f5f5f5;
+      --cp-border: #dedede;
+      --cp-border-strong: #919191;
+      --cp-text: #242424;
+      --cp-text-muted: #5c5c5c;
+      --cp-text-soft: #6f6f6f;
+      --cp-accent: #b11f4b;
+      --cp-accent-hover: #9a1a41;
+      --cp-accent-soft: rgba(177, 31, 75, 0.08);
+      --cp-accent-fg: #ffffff;
+      --cp-success: #16a34a;
+      --cp-danger: #dc2626;
+      --cp-warning: #f59e0b;
+      --cp-link: #0078d4;
+      --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+      --cp-overlay: rgba(255, 255, 255, 0.8);
+      --cp-panel: rgba(255, 255, 255, 0.86);
+      --cp-panel-strong: rgba(255, 255, 255, 0.96);
+      --cp-sheen: rgba(255, 255, 255, 0.55);
+      --cp-highlight: rgba(177, 31, 75, 0.12);
+    }
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --cp-bg: #3d3b3a;
+      --cp-bg-elevated: #343231;
+      --cp-surface: #292929;
+      --cp-surface-soft: #2e2e2e;
+      --cp-border: #474747;
+      --cp-border-strong: #5f5f5f;
+      --cp-text: #dedede;
+      --cp-text-muted: #919191;
+      --cp-text-soft: #b0b0b0;
+      --cp-accent: #fd8ea1;
+      --cp-accent-hover: #fb7b91;
+      --cp-accent-soft: rgba(253, 142, 161, 0.14);
+      --cp-accent-fg: #1a1a1a;
+      --cp-success: #4ade80;
+      --cp-danger: #f87171;
+      --cp-warning: #fbbf24;
+      --cp-link: #4da6ff;
+      --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+      --cp-overlay: rgba(41, 41, 41, 0.88);
+      --cp-panel: rgba(41, 41, 41, 0.72);
+      --cp-panel-strong: rgba(41, 41, 41, 0.96);
+      --cp-sheen: rgba(255, 255, 255, 0.04);
+      --cp-highlight: rgba(253, 142, 161, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; }
+    a { color: var(--cp-link); }
+    header { padding: 48px 24px 36px; background: var(--cp-surface); border-bottom: 1px solid var(--cp-border); }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    .eyebrow { color: var(--cp-accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; }
+    h1 { margin: 8px 0; font-size: clamp(2.2rem, 6vw, 4.4rem); line-height: 1.05; }
+    h2 { margin-top: 0; color: var(--cp-accent); }
+    h3 { color: var(--cp-text); }
+    .lede { max-width: 760px; color: var(--cp-text-muted); font-size: 1.15rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    nav a, .pill { padding: 6px 11px; border: 1px solid var(--cp-border); border-radius: .625rem; text-decoration: none; background: var(--cp-surface-soft); }
+    main { padding: 28px 24px 64px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    section, article { background: var(--cp-surface); border: 1px solid var(--cp-border); border-radius: 16px; padding: 22px; box-shadow: 0 0 2px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.14); margin-bottom: 16px; }
+    code, pre { font-family: Consolas, "Courier New", Courier, monospace; }
+    code { background: var(--cp-surface-soft); padding: 2px 5px; border-radius: .625rem; }
+    pre { overflow: auto; padding: 16px; background: var(--cp-bg-elevated); border: 1px solid var(--cp-border); border-radius: .625rem; }
+    .callout { border-left: 4px solid var(--cp-accent); background: var(--cp-accent-soft); padding: 12px 16px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 9px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--cp-border); }
+    th { color: var(--cp-accent); }
+    footer { color: var(--cp-text-muted); padding: 24px; border-top: 1px solid var(--cp-border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Clipart Studio SDK</div>
+      <h1>Build, browse, tag, and grade SVG clipart.</h1>
+      <p class="lede">A local-first SDK and gallery for 57,015 Microsoft clipart SVG assets, with searchable metadata, persistent human feedback, render diagnostics, and an offline multi-agent evaluation pipeline.</p>
+      <nav>
+        <a href="#quickstart">Quick start</a>
+        <a href="#gallery">Gallery SDK</a>
+        <a href="#assets">Asset model</a>
+        <a href="#evaluation">Evaluation SDK</a>
+        <a href="#state">Shared state</a>
+        <a href="#operations">Operations</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="quickstart">
+      <h2>Quick start</h2>
+      <pre><code>node build-index.js
+node eval-pipeline.js 120
+start gallery.html
+start eval-out\run-report.html</code></pre>
+      <p>The gallery is a static application. The index build is deterministic and does not require a package manager or network access. The evaluation runner accepts a sample size; pass <code>57015</code> to process the full corpus.</p>
+      <div class="callout"><strong>Local-first:</strong> the included adapters do not send SVG content to external model providers. Remote multimodal adapters can be added behind the same adapter contract.</div>
+    </section>
+    <section id="gallery">
+      <h2>Gallery SDK</h2>
+      <p><code>gallery.html</code> loads <code>clipart-index.js</code>, renders lazy SVG thumbnails, and uses URL-safe path segments for local file access.</p>
+      <div class="grid">
+        <article><h3>Search and taxonomy</h3><p>Search uses generated filename terms, category assignments, icon suitability scores, and stable <code>MC...</code> asset identifiers.</p></article>
+        <article><h3>Human feedback</h3><p>Card controls support thumbs up, thumbs down, star, flag, and question mark states. State is persisted in browser storage.</p></article>
+        <article><h3>Broken-image workflow</h3><p>Failed loads are recorded and surfaced through filtering and lightbox controls so rendering issues become reviewable data.</p></article>
+      </div>
+      <table><tr><th>Storage key</th><th>Purpose</th></tr>
+        <tr><td><code>cp_votes</code></td><td>Thumbs up/down feedback keyed by asset ID.</td></tr>
+        <tr><td><code>cp_sets</code>, <code>cp_active</code></td><td>Saved collections and the active collection.</td></tr>
+        <tr><td><code>cp_broken</code></td><td>Assets that failed to render.</td></tr>
+        <tr><td><code>cp_questions</code></td><td>Assets requiring human clarification.</td></tr>
+      </table>
+    </section>
+    <section id="assets">
+      <h2>Asset model</h2>
+      <pre><code>{
+  "assetId": "MC900423477",
+  "path": "svgs/shortened,tags,MC900423477.svg",
+  "filenameTags": ["shortened", "tags"],
+  "category": "nature",
+  "iconScore": 42,
+  "renderStatus": "ok"
+}</code></pre>
+      <p><code>clipart-data.js</code> is the authoritative path manifest. <code>clipart-index.js</code> is generated output and should be rebuilt rather than edited manually. SVG titles and descriptions remain available for future metadata reconstruction where shortened filenames removed legacy terms.</p>
+    </section>
+    <section id="evaluation">
+      <h2>Evaluation SDK</h2>
+      <p><code>eval-pipeline.js</code> creates a seeded benchmark, runs local adapters in round-robin order, records every turn, computes consensus, and writes JSON plus an HTML scorecard.</p>
+      <div class="grid">
+        <article><h3>filename-agent</h3><p>Extracts canonical tags and uses the generated category index.</p></article>
+        <article><h3>taxonomy-agent</h3><p>Applies the existing category keyword taxonomy and incorporates prior turns.</p></article>
+        <article><h3>svg-structure-agent</h3><p>Checks SVG roots, viewBox presence, external references, text density, and likely blank renders.</p></article>
+      </div>
+      <h3>Metrics</h3>
+      <p>The report includes category accuracy, render accuracy, multilabel tag precision/recall/F1, icon-grade mean absolute error, and average confidence. The current benchmark uses silver labels derived from deterministic local signals; human review should be added before using results as model-quality claims.</p>
+    </section>
+    <section id="state">
+      <h2>Round-robin shared state</h2>
+      <table><tr><th>File</th><th>Role</th></tr>
+        <tr><td><code>eval-state/run-manifest.json</code></td><td>Mutable run identity, seed, agent order, progress, and completion state.</td></tr>
+        <tr><td><code>eval-state/turn-log.jsonl</code></td><td>Append-only audit trail containing each agent proposal, evidence, confidence, and timestamp.</td></tr>
+      </table>
+      <p>This split keeps resumable operational state separate from the audit trail. A future distributed runner can use the manifest as a lease/checkpoint record while preserving the turn log as the source of truth for review.</p>
+    </section>
+    <section id="operations">
+      <h2>Operations and extension points</h2>
+      <ul>
+        <li>Keep asset IDs stable when renaming files; update both manifests and regenerate the index.</li>
+        <li>Add new agents by implementing the same turn output: tags, category, icon grade, render status, confidence, and evidence.</li>
+        <li>Replace silver labels with human-reviewed labels for a defensible grading benchmark.</li>
+        <li>Add pair manifests for duplicate detection and calibration sets for confidence scoring.</li>
+        <li>Publish <code>index.html</code> with GitHub Pages to make this wiki the public SDK entry point.</li>
+      </ul>
+      <div class="callout"><strong>Repository:</strong> <a href="https://github.com/dayour/clipart-studio">github.com/dayour/clipart-studio</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap">Clipart Studio SDK documentation. Generated as a single-file Jekyll-compatible wiki page.</div></footer>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "runId": "offline-2026-07-25T21-18-30-073Z",
+  "seed": "20260725",
+  "status": "complete",
+  "sampleSize": 120,
+  "currentAssetIndex": 120,
+  "currentRound": 1,
+  "maxRounds": 1,
+  "agentOrder": [
+    "filename-agent",
+    "taxonomy-agent",
+    "svg-structure-agent"
+  ],
+  "benchmark": "silver-v1"
+}

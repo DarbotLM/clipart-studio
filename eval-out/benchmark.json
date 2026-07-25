@@ -1,0 +1,3424 @@
+[
+  {
+    "assetId": "MC900436087",
+    "path": "svgs/balances,character_traits,characteristics,fairness,flowers,scales,text,traits,MC900436087.svg",
+    "filenameTags": [
+      "balances",
+      "character traits",
+      "characteristics",
+      "fairness",
+      "flowers",
+      "scales",
+      "text",
+      "traits"
+    ],
+    "index": 20355,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "balances",
+        "character traits",
+        "characteristics",
+        "fairness",
+        "flowers"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900305353",
+    "path": "svgs/beverages,coffees,dining,donuts,drinks,foods,pastries,teas,MC900305353.svg",
+    "filenameTags": [
+      "beverages",
+      "coffees",
+      "dining",
+      "donuts",
+      "drinks",
+      "foods",
+      "pastries",
+      "teas"
+    ],
+    "index": 23851,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "beverages",
+        "coffees",
+        "dining",
+        "donuts",
+        "drinks"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900379097",
+    "path": "svgs/animals,cats,healthcare,medicine,nature,occupations,persons,pet_care,pets,veterinarians,women,MC900379097.svg",
+    "filenameTags": [
+      "animals",
+      "cats",
+      "healthcare",
+      "medicine",
+      "nature",
+      "occupations",
+      "persons",
+      "pet care",
+      "pets",
+      "veterinarians",
+      "women"
+    ],
+    "index": 10711,
+    "gold": {
+      "primaryCategory": "health",
+      "canonicalTags": [
+        "animals",
+        "cats",
+        "healthcare",
+        "medicine",
+        "nature"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900250897",
+    "path": "svgs/awareness,environments,garbage,industry,offices,papers,symbols,recycling,trashcans,MC900250897.svg",
+    "filenameTags": [
+      "awareness",
+      "environments",
+      "garbage",
+      "industry",
+      "offices",
+      "papers",
+      "symbols",
+      "recycling",
+      "trashcans"
+    ],
+    "index": 18926,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "awareness",
+        "environments",
+        "garbage",
+        "industry",
+        "offices"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900083327",
+    "path": "svgs/grooms,husbands,males,men,people,persons,special_occasions,spouses,weddings,MC900083327.svg",
+    "filenameTags": [
+      "grooms",
+      "husbands",
+      "males",
+      "men",
+      "people",
+      "persons",
+      "special occasions",
+      "spouses",
+      "weddings"
+    ],
+    "index": 52734,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "grooms",
+        "husbands",
+        "males",
+        "men",
+        "people"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900305343",
+    "path": "svgs/baked_goods,desserts,dining,foods,pastries,pies,MC900305343.svg",
+    "filenameTags": [
+      "baked goods",
+      "desserts",
+      "dining",
+      "foods",
+      "pastries",
+      "pies"
+    ],
+    "index": 20206,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "baked goods",
+        "desserts",
+        "dining",
+        "foods",
+        "pastries"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900250887",
+    "path": "svgs/animals,men,nature,parrots,pirates,treasure_chests,wooden_legs,people,MC900250887.svg",
+    "filenameTags": [
+      "animals",
+      "men",
+      "nature",
+      "parrots",
+      "pirates",
+      "treasure chests",
+      "wooden legs",
+      "people"
+    ],
+    "index": 11650,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "animals",
+        "men",
+        "nature",
+        "parrots",
+        "pirates"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900320782",
+    "path": "svgs/boxing,boxing_gloves,gloves,sporting_equipment,sporting_goods,sports,sports_equipment,MC900320782.svg",
+    "filenameTags": [
+      "boxing",
+      "boxing gloves",
+      "gloves",
+      "sporting equipment",
+      "sporting goods",
+      "sports",
+      "sports equipment"
+    ],
+    "index": 27592,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "boxing",
+        "boxing gloves",
+        "gloves",
+        "sporting equipment",
+        "sporting goods"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900391494",
+    "path": "svgs/cherries,trees,fruits,nature,plants,berries,botany,MC900391494.svg",
+    "filenameTags": [
+      "cherries",
+      "trees",
+      "fruits",
+      "nature",
+      "plants",
+      "berries",
+      "botany"
+    ],
+    "index": 40231,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "cherries",
+        "trees",
+        "fruits",
+        "nature",
+        "plants"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900421618",
+    "path": "svgs/arts,Asian,celadon,china,containers,jars,Korea,porcelains,traditional,vases,MC900421618.svg",
+    "filenameTags": [
+      "arts",
+      "asian",
+      "celadon",
+      "china",
+      "containers",
+      "jars",
+      "korea",
+      "porcelains",
+      "traditional",
+      "vases"
+    ],
+    "index": 14964,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "arts",
+        "asian",
+        "celadon",
+        "china",
+        "containers"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900424618",
+    "path": "svgs/apparel,Cell_phones,clothes,Communications,construction,goggles,hard_hats,hats,industries,males,men,occupations,MC900424618.svg",
+    "filenameTags": [
+      "apparel",
+      "cell phones",
+      "clothes",
+      "communications",
+      "construction",
+      "goggles",
+      "hard hats",
+      "hats",
+      "industries",
+      "males",
+      "men",
+      "occupations"
+    ],
+    "index": 12471,
+    "gold": {
+      "primaryCategory": "comm",
+      "canonicalTags": [
+        "apparel",
+        "cell phones",
+        "clothes",
+        "communications",
+        "construction"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900421602",
+    "path": "svgs/Asian,Korea,reds,shoes,traditional,MC900421602.svg",
+    "filenameTags": [
+      "asian",
+      "korea",
+      "reds",
+      "shoes",
+      "traditional"
+    ],
+    "index": 15995,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "asian",
+        "korea",
+        "reds",
+        "shoes",
+        "traditional"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900326922",
+    "path": "svgs/Canada,maps,New_Brunswick,North_America,provinces,MC900326922.svg",
+    "filenameTags": [
+      "canada",
+      "maps",
+      "new brunswick",
+      "north america",
+      "provinces"
+    ],
+    "index": 35508,
+    "gold": {
+      "primaryCategory": "location",
+      "canonicalTags": [
+        "canada",
+        "maps",
+        "new brunswick",
+        "north america",
+        "provinces"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900023531",
+    "path": "svgs/careers,dining,employees,fast_foods,food,hot_dog_vendors,hotdogs,jobs,lunches,males,meals,meats,men,occupations,people,MC900023531.svg",
+    "filenameTags": [
+      "careers",
+      "dining",
+      "employees",
+      "fast foods",
+      "food",
+      "hot dog vendors",
+      "hotdogs",
+      "jobs",
+      "lunches",
+      "males",
+      "meals",
+      "meats",
+      "men",
+      "occupations",
+      "people"
+    ],
+    "index": 36211,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "careers",
+        "dining",
+        "employees",
+        "fast foods",
+        "food"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900326664",
+    "path": "svgs/aircraft,airplanes,planes,pontoon_planes,pontoons,seaplanes,transportation,MC900326664.svg",
+    "filenameTags": [
+      "aircraft",
+      "airplanes",
+      "planes",
+      "pontoon planes",
+      "pontoons",
+      "seaplanes",
+      "transportation"
+    ],
+    "index": 6031,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "aircraft",
+        "airplanes",
+        "planes",
+        "pontoon planes",
+        "pontoons"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900183518",
+    "path": "svgs/Bridge_of_the_Americas,bridges,buildings,landmarks,Panama_Canal,places,transportation,travel,MC900183518.svg",
+    "filenameTags": [
+      "bridge of the americas",
+      "bridges",
+      "buildings",
+      "landmarks",
+      "panama canal",
+      "places",
+      "transportation",
+      "travel"
+    ],
+    "index": 28913,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "bridge of the americas",
+        "bridges",
+        "buildings",
+        "landmarks",
+        "panama canal"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900183502",
+    "path": "svgs/buildings,landmarks,Mayan_ruins,travel,MC900183502.svg",
+    "filenameTags": [
+      "buildings",
+      "landmarks",
+      "mayan ruins",
+      "travel"
+    ],
+    "index": 30621,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "buildings",
+        "landmarks",
+        "mayan ruins",
+        "travel"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900013072",
+    "path": "svgs/accessories,clothes,cowboy_hats,hats,households,MC900013072.svg",
+    "filenameTags": [
+      "accessories",
+      "clothes",
+      "cowboy hats",
+      "hats",
+      "households"
+    ],
+    "index": 3494,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "accessories",
+        "clothes",
+        "cowboy hats",
+        "hats",
+        "households"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900283355",
+    "path": "svgs/bar_charts,business,businessmen,businesswomen,dollar_signs,females,males,men,metaphors,people,persons,puzzles,teamwork,women,MC900283355.svg",
+    "filenameTags": [
+      "bar charts",
+      "business",
+      "businessmen",
+      "businesswomen",
+      "dollar signs",
+      "females",
+      "males",
+      "men",
+      "metaphors",
+      "people",
+      "persons",
+      "puzzles",
+      "teamwork",
+      "women"
+    ],
+    "index": 21587,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "bar charts",
+        "business",
+        "businessmen",
+        "businesswomen",
+        "dollar signs"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900424682",
+    "path": "svgs/capsules,drugs,healthcare,icons,medications,medicines,pharmaceuticals,pills,symbols,MC900424682.svg",
+    "filenameTags": [
+      "capsules",
+      "drugs",
+      "healthcare",
+      "icons",
+      "medications",
+      "medicines",
+      "pharmaceuticals",
+      "pills",
+      "symbols"
+    ],
+    "index": 36036,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "capsules",
+        "drugs",
+        "healthcare",
+        "icons",
+        "medications"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900001332",
+    "path": "svgs/bedrooms,beds,boys,furnitures,males,people,persons,readings,teenagers,teens,MC900001332.svg",
+    "filenameTags": [
+      "bedrooms",
+      "beds",
+      "boys",
+      "furnitures",
+      "males",
+      "people",
+      "persons",
+      "readings",
+      "teenagers",
+      "teens"
+    ],
+    "index": 22964,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "bedrooms",
+        "beds",
+        "boys",
+        "furnitures",
+        "males"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900421698",
+    "path": "svgs/Asian,Eunyul_masks,Korea,Malddugi_masks,masks,theaters,traditional,MC900421698.svg",
+    "filenameTags": [
+      "asian",
+      "eunyul masks",
+      "korea",
+      "malddugi masks",
+      "masks",
+      "theaters",
+      "traditional"
+    ],
+    "index": 15921,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "asian",
+        "eunyul masks",
+        "korea",
+        "malddugi masks",
+        "masks"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900023579",
+    "path": "svgs/CDs,entertainment,music,software,MC900023579.svg",
+    "filenameTags": [
+      "cds",
+      "entertainment",
+      "music",
+      "software"
+    ],
+    "index": 38042,
+    "gold": {
+      "primaryCategory": "media",
+      "canonicalTags": [
+        "cds",
+        "entertainment",
+        "music",
+        "software"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900424698",
+    "path": "svgs/animals,aquatic_animals,aquatic_life,crustaceans,lobsters,marine_animals,marine_life,nature,wild_animals,wildlife,MC900424698.svg",
+    "filenameTags": [
+      "animals",
+      "aquatic animals",
+      "aquatic life",
+      "crustaceans",
+      "lobsters",
+      "marine animals",
+      "marine life",
+      "nature",
+      "wild animals",
+      "wildlife"
+    ],
+    "index": 7897,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "animals",
+        "aquatic animals",
+        "aquatic life",
+        "crustaceans",
+        "lobsters"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900023581",
+    "path": "svgs/nature,symbols,tornados,weather,MC900023581.svg",
+    "filenameTags": [
+      "nature",
+      "symbols",
+      "tornados",
+      "weather"
+    ],
+    "index": 56296,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "nature",
+        "symbols",
+        "tornados",
+        "weather"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900326942",
+    "path": "svgs/continents,maps,South_America,MC900326942.svg",
+    "filenameTags": [
+      "continents",
+      "maps",
+      "south america"
+    ],
+    "index": 44638,
+    "gold": {
+      "primaryCategory": "location",
+      "canonicalTags": [
+        "continents",
+        "maps",
+        "south america"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900082353",
+    "path": "svgs/connections,industries,industry,leaks,oils,petroleums,pipelines,pipes,seals,MC900082353.svg",
+    "filenameTags": [
+      "connections",
+      "industries",
+      "industry",
+      "leaks",
+      "oils",
+      "petroleums",
+      "pipelines",
+      "pipes",
+      "seals"
+    ],
+    "index": 43957,
+    "gold": {
+      "primaryCategory": "cloud",
+      "canonicalTags": [
+        "connections",
+        "industries",
+        "industry",
+        "leaks",
+        "oils"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900394254",
+    "path": "svgs/backgrounds,decorations,designs,MC900394254.svg",
+    "filenameTags": [
+      "backgrounds",
+      "decorations",
+      "designs"
+    ],
+    "index": 19602,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "backgrounds",
+        "decorations",
+        "designs"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900326958",
+    "path": "svgs/Canada,countries_or_regions,geography,maps,North_America,MC900326958.svg",
+    "filenameTags": [
+      "canada",
+      "countries or regions",
+      "geography",
+      "maps",
+      "north america"
+    ],
+    "index": 35469,
+    "gold": {
+      "primaryCategory": "location",
+      "canonicalTags": [
+        "canada",
+        "countries or regions",
+        "geography",
+        "maps",
+        "north america"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900082343",
+    "path": "svgs/gauges,industries,industry,instruments,machinery,machines,people,people_at_work,read-outs,MC900082343.svg",
+    "filenameTags": [
+      "gauges",
+      "industries",
+      "industry",
+      "instruments",
+      "machinery",
+      "machines",
+      "people",
+      "people at work",
+      "read-outs"
+    ],
+    "index": 51998,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "gauges",
+        "industries",
+        "industry",
+        "instruments",
+        "machinery"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900252611",
+    "path": "svgs/bakers,baking,dining,food,occupations,people,people_at_work,persons,MC900252611.svg",
+    "filenameTags": [
+      "bakers",
+      "baking",
+      "dining",
+      "food",
+      "occupations",
+      "people",
+      "people at work",
+      "persons"
+    ],
+    "index": 20251,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "bakers",
+        "baking",
+        "dining",
+        "food",
+        "occupations"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900229949",
+    "path": "svgs/billiards,games,leisure,males,men,persons,pool_players,sports,MC900229949.svg",
+    "filenameTags": [
+      "billiards",
+      "games",
+      "leisure",
+      "males",
+      "men",
+      "persons",
+      "pool players",
+      "sports"
+    ],
+    "index": 24364,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "billiards",
+        "games",
+        "leisure",
+        "males",
+        "men"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900222798",
+    "path": "svgs/congratulations,emotions,happiness,joy,people,persons,smiles,MC900222798.svg",
+    "filenameTags": [
+      "congratulations",
+      "emotions",
+      "happiness",
+      "joy",
+      "people",
+      "persons",
+      "smiles"
+    ],
+    "index": 43941,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "congratulations",
+        "emotions",
+        "happiness",
+        "joy",
+        "people"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900445096",
+    "path": "svgs/animals,herbivorous,mammals,rabbits,standings,wildlife,MC900445096.svg",
+    "filenameTags": [
+      "animals",
+      "herbivorous",
+      "mammals",
+      "rabbits",
+      "standings",
+      "wildlife"
+    ],
+    "index": 11451,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "animals",
+        "herbivorous",
+        "mammals",
+        "rabbits",
+        "standings"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900229955",
+    "path": "svgs/athletes,athletics,females,games,leisure,persons,sports,table_tennis,women,MC900229955.svg",
+    "filenameTags": [
+      "athletes",
+      "athletics",
+      "females",
+      "games",
+      "leisure",
+      "persons",
+      "sports",
+      "table tennis",
+      "women"
+    ],
+    "index": 16590,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "athletes",
+        "athletics",
+        "females",
+        "games",
+        "leisure"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900222786",
+    "path": "svgs/landscapes,mountains,nature,places,sunrises,suns,MC900222786.svg",
+    "filenameTags": [
+      "landscapes",
+      "mountains",
+      "nature",
+      "places",
+      "sunrises",
+      "suns"
+    ],
+    "index": 55107,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "landscapes",
+        "mountains",
+        "nature",
+        "places",
+        "sunrises"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900251339",
+    "path": "svgs/bicycles,bikes,biking,riding,sporting_equipment,sports,transportation,MC900251339.svg",
+    "filenameTags": [
+      "bicycles",
+      "bikes",
+      "biking",
+      "riding",
+      "sporting equipment",
+      "sports",
+      "transportation"
+    ],
+    "index": 24209,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "bicycles",
+        "bikes",
+        "biking",
+        "riding",
+        "sporting equipment"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900312046",
+    "path": "svgs/dining,food,pizza_pies,pizza_slices,pizzas,MC900312046.svg",
+    "filenameTags": [
+      "dining",
+      "food",
+      "pizza pies",
+      "pizza slices",
+      "pizzas"
+    ],
+    "index": 47034,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "dining",
+        "food",
+        "pizza pies",
+        "pizza slices",
+        "pizzas"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900229965",
+    "path": "svgs/animals,equestrians,horseraces,horseracing,horses,jockeys,leisure,males,men,nature,persons,racing,sports,MC900229965.svg",
+    "filenameTags": [
+      "animals",
+      "equestrians",
+      "horseraces",
+      "horseracing",
+      "horses",
+      "jockeys",
+      "leisure",
+      "males",
+      "men",
+      "nature",
+      "persons",
+      "racing",
+      "sports"
+    ],
+    "index": 11275,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "animals",
+        "equestrians",
+        "horseraces",
+        "horseracing",
+        "horses"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900394230",
+    "path": "svgs/blossoms,flowers,Japanese,nature,plants,plums,seasons,spring,trees,MC900394230.svg",
+    "filenameTags": [
+      "blossoms",
+      "flowers",
+      "japanese",
+      "nature",
+      "plants",
+      "plums",
+      "seasons",
+      "spring",
+      "trees"
+    ],
+    "index": 25327,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "blossoms",
+        "flowers",
+        "japanese",
+        "nature",
+        "plants"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900196486",
+    "path": "svgs/dining,foods,fruits,grapes,MC900196486.svg",
+    "filenameTags": [
+      "dining",
+      "foods",
+      "fruits",
+      "grapes"
+    ],
+    "index": 47059,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "dining",
+        "foods",
+        "fruits",
+        "grapes"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900187969",
+    "path": "svgs/days,symbols,Thursday,MC900187969.svg",
+    "filenameTags": [
+      "days",
+      "symbols",
+      "thursday"
+    ],
+    "index": 46192,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "days",
+        "symbols",
+        "thursday"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900187951",
+    "path": "svgs/astrological,astrology,Pisces,religion,symbols,zodiacs,MC900187951.svg",
+    "filenameTags": [
+      "astrological",
+      "astrology",
+      "pisces",
+      "religion",
+      "symbols",
+      "zodiacs"
+    ],
+    "index": 16159,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "astrological",
+        "astrology",
+        "pisces",
+        "religion",
+        "symbols"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900446228",
+    "path": "svgs/glows,rounds,skies,smiling,spheres,stars,yellow,MC900446228.svg",
+    "filenameTags": [
+      "glows",
+      "rounds",
+      "skies",
+      "smiling",
+      "spheres",
+      "stars",
+      "yellow"
+    ],
+    "index": 52281,
+    "gold": {
+      "primaryCategory": "social",
+      "canonicalTags": [
+        "glows",
+        "rounds",
+        "skies",
+        "smiling",
+        "spheres"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900229925",
+    "path": "svgs/auto_races,checkered_flags,flags,leisure,persons,racing,sports,MC900229925.svg",
+    "filenameTags": [
+      "auto races",
+      "checkered flags",
+      "flags",
+      "leisure",
+      "persons",
+      "racing",
+      "sports"
+    ],
+    "index": 18067,
+    "gold": {
+      "primaryCategory": "status",
+      "canonicalTags": [
+        "auto races",
+        "checkered flags",
+        "flags",
+        "leisure",
+        "persons"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900285948",
+    "path": "svgs/animals,bats,moons,nature,nights,MC900285948.svg",
+    "filenameTags": [
+      "animals",
+      "bats",
+      "moons",
+      "nature",
+      "nights"
+    ],
+    "index": 8986,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "animals",
+        "bats",
+        "moons",
+        "nature",
+        "nights"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900044929",
+    "path": "svgs/bankers,banking,banks,business,careers,clerks,coins,currencies,dollars,employees,jobs,males,men,monies,occupations,people,MC900044929.svg",
+    "filenameTags": [
+      "bankers",
+      "banking",
+      "banks",
+      "business",
+      "careers",
+      "clerks",
+      "coins",
+      "currencies",
+      "dollars",
+      "employees",
+      "jobs",
+      "males",
+      "men",
+      "monies",
+      "occupations",
+      "people"
+    ],
+    "index": 21348,
+    "gold": {
+      "primaryCategory": "money",
+      "canonicalTags": [
+        "bankers",
+        "banking",
+        "banks",
+        "business",
+        "careers"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900446236",
+    "path": "svgs/aprons,children,cooking,eggs,enjoyment,food,frying,girls,happiness,hats,kids,pans,people,smiling,spatulas,MC900446236.svg",
+    "filenameTags": [
+      "aprons",
+      "children",
+      "cooking",
+      "eggs",
+      "enjoyment",
+      "food",
+      "frying",
+      "girls",
+      "happiness",
+      "hats",
+      "kids",
+      "pans",
+      "people",
+      "smiling",
+      "spatulas"
+    ],
+    "index": 13245,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "aprons",
+        "children",
+        "cooking",
+        "eggs",
+        "enjoyment"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900312018",
+    "path": "svgs/aircraft,airships,blimps,dirigibles,transportation,zeppelins,MC900312018.svg",
+    "filenameTags": [
+      "aircraft",
+      "airships",
+      "blimps",
+      "dirigibles",
+      "transportation",
+      "zeppelins"
+    ],
+    "index": 6055,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "aircraft",
+        "airships",
+        "blimps",
+        "dirigibles",
+        "transportation"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900229931",
+    "path": "svgs/athletes,athletics,fitness,joggers,leisure,males,men,persons,sports,MC900229931.svg",
+    "filenameTags": [
+      "athletes",
+      "athletics",
+      "fitness",
+      "joggers",
+      "leisure",
+      "males",
+      "men",
+      "persons",
+      "sports"
+    ],
+    "index": 16599,
+    "gold": {
+      "primaryCategory": "health",
+      "canonicalTags": [
+        "athletes",
+        "athletics",
+        "fitness",
+        "joggers",
+        "leisure"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900412568",
+    "path": "svgs/briefcases,bundles,business,concepts,businessmen,cash,competitions,concepts,dollars,metaphors,winners,currencies,people,MC900412568.svg",
+    "filenameTags": [
+      "briefcases",
+      "bundles",
+      "business",
+      "concepts",
+      "businessmen",
+      "cash",
+      "competitions",
+      "concepts",
+      "dollars",
+      "metaphors",
+      "winners",
+      "currencies",
+      "people"
+    ],
+    "index": 28972,
+    "gold": {
+      "primaryCategory": "money",
+      "canonicalTags": [
+        "briefcases",
+        "bundles",
+        "business",
+        "concepts",
+        "businessmen"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900251355",
+    "path": "svgs/boats,ships,transportation,vessels,watercrafts,MC900251355.svg",
+    "filenameTags": [
+      "boats",
+      "ships",
+      "transportation",
+      "vessels",
+      "watercrafts"
+    ],
+    "index": 25896,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "boats",
+        "ships",
+        "transportation",
+        "vessels",
+        "watercrafts"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900446204",
+    "path": "svgs/climates,clouds,colds,frozen,nature,skies,snowflakes,snows,weather,winter,MC900446204.svg",
+    "filenameTags": [
+      "climates",
+      "clouds",
+      "colds",
+      "frozen",
+      "nature",
+      "skies",
+      "snowflakes",
+      "snows",
+      "weather",
+      "winter"
+    ],
+    "index": 41599,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "climates",
+        "clouds",
+        "colds",
+        "frozen",
+        "nature"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900312026",
+    "path": "svgs/business,cash,chests,furnitures,households,metaphors,monies,riches,treasure_chests,treasures,trunks,wealth,MC900312026.svg",
+    "filenameTags": [
+      "business",
+      "cash",
+      "chests",
+      "furnitures",
+      "households",
+      "metaphors",
+      "monies",
+      "riches",
+      "treasure chests",
+      "treasures",
+      "trunks",
+      "wealth"
+    ],
+    "index": 32017,
+    "gold": {
+      "primaryCategory": "office",
+      "canonicalTags": [
+        "business",
+        "cash",
+        "chests",
+        "furnitures",
+        "households"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900059209",
+    "path": "svgs/buildings,homes,houses,MC900059209.svg",
+    "filenameTags": [
+      "buildings",
+      "homes",
+      "houses"
+    ],
+    "index": 30493,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "buildings",
+        "homes",
+        "houses"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900251341",
+    "path": "svgs/cable_cars,gondolas,transportation,trolley_cars,MC900251341.svg",
+    "filenameTags": [
+      "cable cars",
+      "gondolas",
+      "transportation",
+      "trolley cars"
+    ],
+    "index": 34760,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "cable cars",
+        "gondolas",
+        "transportation",
+        "trolley cars"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900312034",
+    "path": "svgs/cloves,dining,food,garlic,garlic_cloves,produce,seasonings,vegetables,MC900312034.svg",
+    "filenameTags": [
+      "cloves",
+      "dining",
+      "food",
+      "garlic",
+      "garlic cloves",
+      "produce",
+      "seasonings",
+      "vegetables"
+    ],
+    "index": 42002,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "cloves",
+        "dining",
+        "food",
+        "garlic",
+        "garlic cloves"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900358291",
+    "path": "svgs/Africa,countries_or_regions,geography,Mali,maps,MC900358291.svg",
+    "filenameTags": [
+      "africa",
+      "countries or regions",
+      "geography",
+      "mali",
+      "maps"
+    ],
+    "index": 4925,
+    "gold": {
+      "primaryCategory": "location",
+      "canonicalTags": [
+        "africa",
+        "countries or regions",
+        "geography",
+        "mali",
+        "maps"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900406356",
+    "path": "svgs/arts,Brazil,Brazilians,Christ_on_the_Corcovado,Jesus_Christ,males,men,people,religious_figures,Rio_de_Janeiro,Rio_de_Janiero,MC900406356.svg",
+    "filenameTags": [
+      "arts",
+      "brazil",
+      "brazilians",
+      "christ on the corcovado",
+      "jesus christ",
+      "males",
+      "men",
+      "people",
+      "religious figures",
+      "rio de janeiro",
+      "rio de janiero"
+    ],
+    "index": 15005,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "arts",
+        "brazil",
+        "brazilians",
+        "christ on the corcovado",
+        "jesus christ"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900384428",
+    "path": "svgs/business,contracts,devils,metaphors,signed,risks,MC900384428.svg",
+    "filenameTags": [
+      "business",
+      "contracts",
+      "devils",
+      "metaphors",
+      "signed",
+      "risks"
+    ],
+    "index": 32298,
+    "gold": {
+      "primaryCategory": "office",
+      "canonicalTags": [
+        "business",
+        "contracts",
+        "devils",
+        "metaphors",
+        "signed"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900187429",
+    "path": "svgs/automobiles,autos,cars,transportation,vehicles,MC900187429.svg",
+    "filenameTags": [
+      "automobiles",
+      "autos",
+      "cars",
+      "transportation",
+      "vehicles"
+    ],
+    "index": 18370,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "automobiles",
+        "autos",
+        "cars",
+        "transportation",
+        "vehicles"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900441984",
+    "path": "svgs/business_concepts,businesses,chains,concepts,connections,contacts,icons,linked,links,organizations,people,symbols,MC900441984.svg",
+    "filenameTags": [
+      "business concepts",
+      "businesses",
+      "chains",
+      "concepts",
+      "connections",
+      "contacts",
+      "icons",
+      "linked",
+      "links",
+      "organizations",
+      "people",
+      "symbols"
+    ],
+    "index": 31049,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "business concepts",
+        "businesses",
+        "chains",
+        "concepts",
+        "connections"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900379669",
+    "path": "svgs/alcoholic_beverages,beverages,champagne_bottles,champagnes,corks,drinks,food,popping_corks,MC900379669.svg",
+    "filenameTags": [
+      "alcoholic beverages",
+      "beverages",
+      "champagne bottles",
+      "champagnes",
+      "corks",
+      "drinks",
+      "food",
+      "popping corks"
+    ],
+    "index": 6578,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "alcoholic beverages",
+        "beverages",
+        "champagne bottles",
+        "champagnes",
+        "corks"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900319330",
+    "path": "svgs/brass_instruments,music,musical_instruments,sousaphones,tubas,wind_instruments,MC900319330.svg",
+    "filenameTags": [
+      "brass instruments",
+      "music",
+      "musical instruments",
+      "sousaphones",
+      "tubas",
+      "wind instruments"
+    ],
+    "index": 28528,
+    "gold": {
+      "primaryCategory": "media",
+      "canonicalTags": [
+        "brass instruments",
+        "music",
+        "musical instruments",
+        "sousaphones",
+        "tubas"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900406348",
+    "path": "svgs/architectural,architecture,buildings,domes,Dutch,Koninklijk_Paleis,Netherlands,palaces,Royal_Palace,sites,MC900406348.svg",
+    "filenameTags": [
+      "architectural",
+      "architecture",
+      "buildings",
+      "domes",
+      "dutch",
+      "koninklijk paleis",
+      "netherlands",
+      "palaces",
+      "royal palace",
+      "sites"
+    ],
+    "index": 13643,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "architectural",
+        "architecture",
+        "buildings",
+        "domes",
+        "dutch"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900187435",
+    "path": "svgs/motor_homes,RVs,transportation,travel,vehicles,MC900187435.svg",
+    "filenameTags": [
+      "motor homes",
+      "rvs",
+      "transportation",
+      "travel",
+      "vehicles"
+    ],
+    "index": 55988,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "motor homes",
+        "rvs",
+        "transportation",
+        "travel",
+        "vehicles"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900441992",
+    "path": "svgs/arrows,business_concepts,businesses,concepts,connections,contacts,hierarchies,icons,links,organization_charts,MC900441992.svg",
+    "filenameTags": [
+      "arrows",
+      "business concepts",
+      "businesses",
+      "concepts",
+      "connections",
+      "contacts",
+      "hierarchies",
+      "icons",
+      "links",
+      "organization charts"
+    ],
+    "index": 14513,
+    "gold": {
+      "primaryCategory": "nav",
+      "canonicalTags": [
+        "arrows",
+        "business concepts",
+        "businesses",
+        "concepts",
+        "connections"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900319306",
+    "path": "svgs/keyboards,music,musical_instruments,synthesizers,MC900319306.svg",
+    "filenameTags": [
+      "keyboards",
+      "music",
+      "musical instruments",
+      "synthesizers"
+    ],
+    "index": 55031,
+    "gold": {
+      "primaryCategory": "media",
+      "canonicalTags": [
+        "keyboards",
+        "music",
+        "musical instruments",
+        "synthesizers"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900434491",
+    "path": "svgs/alphabets,characters,E,floral,flowers,letters,monograms,nature,plants,symbols,MC900434491.svg",
+    "filenameTags": [
+      "alphabets",
+      "characters",
+      "e",
+      "floral",
+      "flowers",
+      "letters",
+      "monograms",
+      "nature",
+      "plants",
+      "symbols"
+    ],
+    "index": 6924,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "alphabets",
+        "characters",
+        "e",
+        "floral",
+        "flowers"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900149147",
+    "path": "svgs/communications,pay_phones,phones,public_phones,telephone_booths,telephones,MC900149147.svg",
+    "filenameTags": [
+      "communications",
+      "pay phones",
+      "phones",
+      "public phones",
+      "telephone booths",
+      "telephones"
+    ],
+    "index": 42915,
+    "gold": {
+      "primaryCategory": "comm",
+      "canonicalTags": [
+        "communications",
+        "pay phones",
+        "phones",
+        "public phones",
+        "telephone booths"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900251389",
+    "path": "svgs/automobiles,autos,car_rentals,cars,keys,transportation,vehicles,MC900251389.svg",
+    "filenameTags": [
+      "automobiles",
+      "autos",
+      "car rentals",
+      "cars",
+      "keys",
+      "transportation",
+      "vehicles"
+    ],
+    "index": 18223,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "automobiles",
+        "autos",
+        "car rentals",
+        "cars",
+        "keys"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900363956",
+    "path": "svgs/hardware,households,industry,tool_boxes,toolboxes,tools,MC900363956.svg",
+    "filenameTags": [
+      "hardware",
+      "households",
+      "industry",
+      "tool boxes",
+      "toolboxes",
+      "tools"
+    ],
+    "index": 53022,
+    "gold": {
+      "primaryCategory": "settings",
+      "canonicalTags": [
+        "hardware",
+        "households",
+        "industry",
+        "tool boxes",
+        "toolboxes"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900446256",
+    "path": "svgs/books,children,concentration,girls,kids,lamps,leisure,pencils,people,sitting,studies,writings,MC900446256.svg",
+    "filenameTags": [
+      "books",
+      "children",
+      "concentration",
+      "girls",
+      "kids",
+      "lamps",
+      "leisure",
+      "pencils",
+      "people",
+      "sitting",
+      "studies",
+      "writings"
+    ],
+    "index": 26221,
+    "gold": {
+      "primaryCategory": "edu",
+      "canonicalTags": [
+        "books",
+        "children",
+        "concentration",
+        "girls",
+        "kids"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900229995",
+    "path": "svgs/gloves,golf,golf_gloves,golfing,leisure,sports,MC900229995.svg",
+    "filenameTags": [
+      "gloves",
+      "golf",
+      "golf gloves",
+      "golfing",
+      "leisure",
+      "sports"
+    ],
+    "index": 52238,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "gloves",
+        "golf",
+        "golf gloves",
+        "golfing",
+        "leisure"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900083471",
+    "path": "svgs/brides,customs,dances,dancing,Jewish_customs,Jewish_traditions,Judaism,marriages,men,persons,special_occasions,traditions,MC900083471.svg",
+    "filenameTags": [
+      "brides",
+      "customs",
+      "dances",
+      "dancing",
+      "jewish customs",
+      "jewish traditions",
+      "judaism",
+      "marriages",
+      "men",
+      "persons",
+      "special occasions",
+      "traditions"
+    ],
+    "index": 28890,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "brides",
+        "customs",
+        "dances",
+        "dancing",
+        "jewish customs"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900048876",
+    "path": "svgs/Chinese_shoes,clothes,footwear,households,MC900048876.svg",
+    "filenameTags": [
+      "chinese shoes",
+      "clothes",
+      "footwear",
+      "households"
+    ],
+    "index": 40750,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "chinese shoes",
+        "clothes",
+        "footwear",
+        "households"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900379971",
+    "path": "svgs/academics,books,libraries,stacks,MC900379971.svg",
+    "filenameTags": [
+      "academics",
+      "books",
+      "libraries",
+      "stacks"
+    ],
+    "index": 2709,
+    "gold": {
+      "primaryCategory": "edu",
+      "canonicalTags": [
+        "academics",
+        "books",
+        "libraries",
+        "stacks"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900048844",
+    "path": "svgs/boys,kids,leisure,males,men,people,persons,recreation,seasons,snowboarders,snowboarding,snowboards,snowfalls,snowflakes,MC900048844.svg",
+    "filenameTags": [
+      "boys",
+      "kids",
+      "leisure",
+      "males",
+      "men",
+      "people",
+      "persons",
+      "recreation",
+      "seasons",
+      "snowboarders",
+      "snowboarding",
+      "snowboards",
+      "snowfalls",
+      "snowflakes"
+    ],
+    "index": 28358,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "boys",
+        "kids",
+        "leisure",
+        "males",
+        "men"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900379949",
+    "path": "svgs/business_equipment,businesses,copiers,office_equipment,photocopiers,MC900379949.svg",
+    "filenameTags": [
+      "business equipment",
+      "businesses",
+      "copiers",
+      "office equipment",
+      "photocopiers"
+    ],
+    "index": 31121,
+    "gold": {
+      "primaryCategory": "office",
+      "canonicalTags": [
+        "business equipment",
+        "businesses",
+        "copiers",
+        "office equipment",
+        "photocopiers"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900187485",
+    "path": "svgs/buildings,homes,stories,two_story_houses,MC900187485.svg",
+    "filenameTags": [
+      "buildings",
+      "homes",
+      "stories",
+      "two story houses"
+    ],
+    "index": 30561,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "buildings",
+        "homes",
+        "stories",
+        "two story houses"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900346951",
+    "path": "svgs/animals,nature,reptiles,snakes,MC900346951.svg",
+    "filenameTags": [
+      "animals",
+      "nature",
+      "reptiles",
+      "snakes"
+    ],
+    "index": 11705,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "animals",
+        "nature",
+        "reptiles",
+        "snakes"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900187491",
+    "path": "svgs/buildings,skyscrapers,MC900187491.svg",
+    "filenameTags": [
+      "buildings",
+      "skyscrapers"
+    ],
+    "index": 30675,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "buildings",
+        "skyscrapers"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900390874",
+    "path": "svgs/Christmas,gifts,holidays,men,people,presents,shopping_bags,special_occasions,women,festivals,tradition,MC900390874.svg",
+    "filenameTags": [
+      "christmas",
+      "gifts",
+      "holidays",
+      "men",
+      "people",
+      "presents",
+      "shopping bags",
+      "special occasions",
+      "women",
+      "festivals",
+      "tradition"
+    ],
+    "index": 41067,
+    "gold": {
+      "primaryCategory": "money",
+      "canonicalTags": [
+        "christmas",
+        "gifts",
+        "holidays",
+        "men",
+        "people"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900434429",
+    "path": "svgs/clothes,couples,dates,dating,dresses,men,persons,prom_dresses,proms,special_occasions,suits,teens,women,MC900434429.svg",
+    "filenameTags": [
+      "clothes",
+      "couples",
+      "dates",
+      "dating",
+      "dresses",
+      "men",
+      "persons",
+      "prom dresses",
+      "proms",
+      "special occasions",
+      "suits",
+      "teens",
+      "women"
+    ],
+    "index": 41793,
+    "gold": {
+      "primaryCategory": "time",
+      "canonicalTags": [
+        "clothes",
+        "couples",
+        "dates",
+        "dating",
+        "dresses"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900338484",
+    "path": "svgs/barbecues,cooking,food,grilling,grills,households,men,outdoor_cooking,persons,MC900338484.svg",
+    "filenameTags": [
+      "barbecues",
+      "cooking",
+      "food",
+      "grilling",
+      "grills",
+      "households",
+      "men",
+      "outdoor cooking",
+      "persons"
+    ],
+    "index": 21683,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "barbecues",
+        "cooking",
+        "food",
+        "grilling",
+        "grills"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900236628",
+    "path": "svgs/clouds,nature,raining,rains,rainy,weather,MC900236628.svg",
+    "filenameTags": [
+      "clouds",
+      "nature",
+      "raining",
+      "rains",
+      "rainy",
+      "weather"
+    ],
+    "index": 41939,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "clouds",
+        "nature",
+        "raining",
+        "rains",
+        "rainy"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900030478",
+    "path": "svgs/animals,birds,creatures,fowls,nature,wildlife,MC900030478.svg",
+    "filenameTags": [
+      "animals",
+      "birds",
+      "creatures",
+      "fowls",
+      "nature",
+      "wildlife"
+    ],
+    "index": 9531,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "animals",
+        "birds",
+        "creatures",
+        "fowls",
+        "nature"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900048816",
+    "path": "svgs/Chinese_cuisine,Chinese_food,crabs,dining,dishes,households,international_cuisine,international_food,kitchens,meats,plates,MC900048816.svg",
+    "filenameTags": [
+      "chinese cuisine",
+      "chinese food",
+      "crabs",
+      "dining",
+      "dishes",
+      "households",
+      "international cuisine",
+      "international food",
+      "kitchens",
+      "meats",
+      "plates"
+    ],
+    "index": 40731,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "chinese cuisine",
+        "chinese food",
+        "crabs",
+        "dining",
+        "dishes"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900236652",
+    "path": "svgs/cartoons,Cybart,entertainment,horns,music,musical_instruments,musicians,persons,MC900236652.svg",
+    "filenameTags": [
+      "cartoons",
+      "cybart",
+      "entertainment",
+      "horns",
+      "music",
+      "musical instruments",
+      "musicians",
+      "persons"
+    ],
+    "index": 37178,
+    "gold": {
+      "primaryCategory": "media",
+      "canonicalTags": [
+        "cartoons",
+        "cybart",
+        "entertainment",
+        "horns",
+        "music"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900397690",
+    "path": "svgs/carpentry,construction,hacksaws,handsaws,hardware,households,saws,tools,woodworking,MC900397690.svg",
+    "filenameTags": [
+      "carpentry",
+      "construction",
+      "hacksaws",
+      "handsaws",
+      "hardware",
+      "households",
+      "saws",
+      "tools",
+      "woodworking"
+    ],
+    "index": 36466,
+    "gold": {
+      "primaryCategory": "settings",
+      "canonicalTags": [
+        "carpentry",
+        "construction",
+        "hacksaws",
+        "handsaws",
+        "hardware"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900123259",
+    "path": "svgs/blooms,blossoms,flowers,nature,plants,MC900123259.svg",
+    "filenameTags": [
+      "blooms",
+      "blossoms",
+      "flowers",
+      "nature",
+      "plants"
+    ],
+    "index": 25255,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "blooms",
+        "blossoms",
+        "flowers",
+        "nature",
+        "plants"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900356189",
+    "path": "svgs/businesses,communications,fax_machines,faxes,office_supplies,technology,telecommunications,MC900356189.svg",
+    "filenameTags": [
+      "businesses",
+      "communications",
+      "fax machines",
+      "faxes",
+      "office supplies",
+      "technology",
+      "telecommunications"
+    ],
+    "index": 33906,
+    "gold": {
+      "primaryCategory": "office",
+      "canonicalTags": [
+        "businesses",
+        "communications",
+        "fax machines",
+        "faxes",
+        "office supplies"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900236644",
+    "path": "svgs/balancing,children,dining,foods,ice_cream_cones,kids,persons,MC900236644.svg",
+    "filenameTags": [
+      "balancing",
+      "children",
+      "dining",
+      "foods",
+      "ice cream cones",
+      "kids",
+      "persons"
+    ],
+    "index": 20424,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "balancing",
+        "children",
+        "dining",
+        "foods",
+        "ice cream cones"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900015986",
+    "path": "svgs/careers,construction,employees,frames,industries,industry,insulation,jobs,laborers,occupations,people,people_at_work,persons,MC900015986.svg",
+    "filenameTags": [
+      "careers",
+      "construction",
+      "employees",
+      "frames",
+      "industries",
+      "industry",
+      "insulation",
+      "jobs",
+      "laborers",
+      "occupations",
+      "people",
+      "people at work",
+      "persons"
+    ],
+    "index": 36181,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "careers",
+        "construction",
+        "employees",
+        "frames",
+        "industries"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900356171",
+    "path": "svgs/businesses,computers,computing,global,globes,laptop_computers,maps,notebook_computers,office_supplies,MC900356171.svg",
+    "filenameTags": [
+      "businesses",
+      "computers",
+      "computing",
+      "global",
+      "globes",
+      "laptop computers",
+      "maps",
+      "notebook computers",
+      "office supplies"
+    ],
+    "index": 34008,
+    "gold": {
+      "primaryCategory": "devices",
+      "canonicalTags": [
+        "businesses",
+        "computers",
+        "computing",
+        "global",
+        "globes"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900426158",
+    "path": "svgs/Bible_stories,blessings,Christ,Christianity,gestures,Jesus,Jesus_Christ,males,men,persons,religions,religious_figures,MC900426158.svg",
+    "filenameTags": [
+      "bible stories",
+      "blessings",
+      "christ",
+      "christianity",
+      "gestures",
+      "jesus",
+      "jesus christ",
+      "males",
+      "men",
+      "persons",
+      "religions",
+      "religious figures"
+    ],
+    "index": 24041,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "bible stories",
+        "blessings",
+        "christ",
+        "christianity",
+        "gestures"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900311942",
+    "path": "svgs/beacons,buildings,lighthouses,transportation,MC900311942.svg",
+    "filenameTags": [
+      "beacons",
+      "buildings",
+      "lighthouses",
+      "transportation"
+    ],
+    "index": 22661,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "beacons",
+        "buildings",
+        "lighthouses",
+        "transportation"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900434459",
+    "path": "svgs/flowers,nature,plants,seasons,spring,spring_flowers,springtime,text,MC900434459.svg",
+    "filenameTags": [
+      "flowers",
+      "nature",
+      "plants",
+      "seasons",
+      "spring",
+      "spring flowers",
+      "springtime",
+      "text"
+    ],
+    "index": 50967,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "flowers",
+        "nature",
+        "plants",
+        "seasons",
+        "spring"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900338452",
+    "path": "svgs/beverages,boys,children,community_services,events,fruits,fundraisers,kids,lemonade_stands,lemonades,lemons,persons,MC900338452.svg",
+    "filenameTags": [
+      "beverages",
+      "boys",
+      "children",
+      "community services",
+      "events",
+      "fruits",
+      "fundraisers",
+      "kids",
+      "lemonade stands",
+      "lemonades",
+      "lemons",
+      "persons"
+    ],
+    "index": 23573,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "beverages",
+        "boys",
+        "children",
+        "community services",
+        "events"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900215374",
+    "path": "svgs/food,fruits,produce,strawberries,ripe,agriculture,MC900215374.svg",
+    "filenameTags": [
+      "food",
+      "fruits",
+      "produce",
+      "strawberries",
+      "ripe",
+      "agriculture"
+    ],
+    "index": 51160,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "food",
+        "fruits",
+        "produce",
+        "strawberries",
+        "ripe"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900390810",
+    "path": "svgs/business,businessmen,businesswomen,looking_ahead,metaphors,people,searching,spyglasses,telescopes,MC900390810.svg",
+    "filenameTags": [
+      "business",
+      "businessmen",
+      "businesswomen",
+      "looking ahead",
+      "metaphors",
+      "people",
+      "searching",
+      "spyglasses",
+      "telescopes"
+    ],
+    "index": 31378,
+    "gold": {
+      "primaryCategory": "office",
+      "canonicalTags": [
+        "business",
+        "businessmen",
+        "businesswomen",
+        "looking ahead",
+        "metaphors"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900338468",
+    "path": "svgs/babies,bathing,Fathers,households,men,persons,tubs,MC900338468.svg",
+    "filenameTags": [
+      "babies",
+      "bathing",
+      "fathers",
+      "households",
+      "men",
+      "persons",
+      "tubs"
+    ],
+    "index": 19151,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "babies",
+        "bathing",
+        "fathers",
+        "households",
+        "men"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900412212",
+    "path": "svgs/announcements,businesses,businesspeople,communications,letters,megaphones,people,skylines,symbols,MC900412212.svg",
+    "filenameTags": [
+      "announcements",
+      "businesses",
+      "businesspeople",
+      "communications",
+      "letters",
+      "megaphones",
+      "people",
+      "skylines",
+      "symbols"
+    ],
+    "index": 11949,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "announcements",
+        "businesses",
+        "businesspeople",
+        "communications",
+        "letters"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900223044",
+    "path": "svgs/households,mallet_of_luck,mallets,mallets_of_luck,MC900223044.svg",
+    "filenameTags": [
+      "households",
+      "mallet of luck",
+      "mallets",
+      "mallets of luck"
+    ],
+    "index": 54108,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "households",
+        "mallet of luck",
+        "mallets",
+        "mallets of luck"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900058348",
+    "path": "svgs/dining,food,meals,meats,seafoods,shrimps,MC900058348.svg",
+    "filenameTags": [
+      "dining",
+      "food",
+      "meals",
+      "meats",
+      "seafoods",
+      "shrimps"
+    ],
+    "index": 47001,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "dining",
+        "food",
+        "meals",
+        "meats",
+        "seafoods"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900279050",
+    "path": "svgs/buildings,calculators,factories,industries,industry,manufacturing,MC900279050.svg",
+    "filenameTags": [
+      "buildings",
+      "calculators",
+      "factories",
+      "industries",
+      "industry",
+      "manufacturing"
+    ],
+    "index": 29796,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "buildings",
+        "calculators",
+        "factories",
+        "industries",
+        "industry"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900356109",
+    "path": "svgs/animals,fishes,wildlife,MC900356109.svg",
+    "filenameTags": [
+      "animals",
+      "fishes",
+      "wildlife"
+    ],
+    "index": 11373,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "animals",
+        "fishes",
+        "wildlife"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900279066",
+    "path": "svgs/buildings,home_inspections,homes,houses,industries,industry,MC900279066.svg",
+    "filenameTags": [
+      "buildings",
+      "home inspections",
+      "homes",
+      "houses",
+      "industries",
+      "industry"
+    ],
+    "index": 30463,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "buildings",
+        "home inspections",
+        "homes",
+        "houses",
+        "industries"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900311626",
+    "path": "svgs/seasons,snowing,snowmen,snows,weather,winter,MC900311626.svg",
+    "filenameTags": [
+      "seasons",
+      "snowing",
+      "snowmen",
+      "snows",
+      "weather",
+      "winter"
+    ],
+    "index": 56740,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "seasons",
+        "snowing",
+        "snowmen",
+        "snows",
+        "weather"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900311922",
+    "path": "svgs/aircraft,airliners,airplanes,jets,transportation,MC900311922.svg",
+    "filenameTags": [
+      "aircraft",
+      "airliners",
+      "airplanes",
+      "jets",
+      "transportation"
+    ],
+    "index": 5893,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "aircraft",
+        "airliners",
+        "airplanes",
+        "jets",
+        "transportation"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900213049",
+    "path": "svgs/businesses,businessmen,cell_phones,cellphones,communications,jobs,males,men,occupations,people_at_work,persons,phones,MC900213049.svg",
+    "filenameTags": [
+      "businesses",
+      "businessmen",
+      "cell phones",
+      "cellphones",
+      "communications",
+      "jobs",
+      "males",
+      "men",
+      "occupations",
+      "people at work",
+      "persons",
+      "phones"
+    ],
+    "index": 32788,
+    "gold": {
+      "primaryCategory": "comm",
+      "canonicalTags": [
+        "businesses",
+        "businessmen",
+        "cell phones",
+        "cellphones",
+        "communications"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900311650",
+    "path": "svgs/cartoons,celebrations,Cybart,Easter,Easter_eggs,holidays,special_occasions,MC900311650.svg",
+    "filenameTags": [
+      "cartoons",
+      "celebrations",
+      "cybart",
+      "easter",
+      "easter eggs",
+      "holidays",
+      "special occasions"
+    ],
+    "index": 36723,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "cartoons",
+        "celebrations",
+        "cybart",
+        "easter",
+        "easter eggs"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900311938",
+    "path": "svgs/cargoes,container_ships,industries,industry,shipping,ships,transportation,vessels,watercrafts,MC900311938.svg",
+    "filenameTags": [
+      "cargoes",
+      "container ships",
+      "industries",
+      "industry",
+      "shipping",
+      "ships",
+      "transportation",
+      "vessels",
+      "watercrafts"
+    ],
+    "index": 36318,
+    "gold": {
+      "primaryCategory": "transport",
+      "canonicalTags": [
+        "cargoes",
+        "container ships",
+        "industries",
+        "industry",
+        "shipping"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900311646",
+    "path": "svgs/babies,births,cartoons,Cybart,households,pacifiers,playthings,special_occasions,toys,MC900311646.svg",
+    "filenameTags": [
+      "babies",
+      "births",
+      "cartoons",
+      "cybart",
+      "households",
+      "pacifiers",
+      "playthings",
+      "special occasions",
+      "toys"
+    ],
+    "index": 19165,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "babies",
+        "births",
+        "cartoons",
+        "cybart",
+        "households"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900054089",
+    "path": "svgs/4_leaf_clovers,borders,decorations,dividers,four_leaf_clovers,four-leafed_clovers,frames,Happy_Saint_Patrick_s_Day,MC900054089.svg",
+    "filenameTags": [
+      "4 leaf clovers",
+      "borders",
+      "decorations",
+      "dividers",
+      "four leaf clovers",
+      "four-leafed clovers",
+      "frames",
+      "happy saint patrick s day"
+    ],
+    "index": 432,
+    "gold": {
+      "primaryCategory": "nature",
+      "canonicalTags": [
+        "4 leaf clovers",
+        "borders",
+        "decorations",
+        "dividers",
+        "four leaf clovers"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900223020",
+    "path": "svgs/celebrations,holidays,households,kites,new_years,special_occasions,tops,toys,MC900223020.svg",
+    "filenameTags": [
+      "celebrations",
+      "holidays",
+      "households",
+      "kites",
+      "new years",
+      "special occasions",
+      "tops",
+      "toys"
+    ],
+    "index": 39207,
+    "gold": {
+      "primaryCategory": "uncategorized",
+      "canonicalTags": [
+        "celebrations",
+        "holidays",
+        "households",
+        "kites",
+        "new years"
+      ],
+      "iconGrade": 1,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900436674",
+    "path": "svgs/females,furs,people,prehistoric,women,MC900436674.svg",
+    "filenameTags": [
+      "females",
+      "furs",
+      "people",
+      "prehistoric",
+      "women"
+    ],
+    "index": 49873,
+    "gold": {
+      "primaryCategory": "users",
+      "canonicalTags": [
+        "females",
+        "furs",
+        "people",
+        "prehistoric",
+        "women"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900019342",
+    "path": "svgs/banking,business,coins,currencies,finances,monies,pennies,United_States_currency,MC900019342.svg",
+    "filenameTags": [
+      "banking",
+      "business",
+      "coins",
+      "currencies",
+      "finances",
+      "monies",
+      "pennies",
+      "united states currency"
+    ],
+    "index": 21406,
+    "gold": {
+      "primaryCategory": "money",
+      "canonicalTags": [
+        "banking",
+        "business",
+        "coins",
+        "currencies",
+        "finances"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900363872",
+    "path": "svgs/arrows,choices,confusion,decision_making,decisions,directions,metaphors,persons,question_marks,signs,symbols,women,MC900363872.svg",
+    "filenameTags": [
+      "arrows",
+      "choices",
+      "confusion",
+      "decision making",
+      "decisions",
+      "directions",
+      "metaphors",
+      "persons",
+      "question marks",
+      "signs",
+      "symbols",
+      "women"
+    ],
+    "index": 14629,
+    "gold": {
+      "primaryCategory": "symbols",
+      "canonicalTags": [
+        "arrows",
+        "choices",
+        "confusion",
+        "decision making",
+        "decisions"
+      ],
+      "iconGrade": 3,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  },
+  {
+    "assetId": "MC900413606",
+    "path": "svgs/alcohols,beverages,cocktails,cold_drinks,dining,food,garnishes,glasses,lemonades,stemware,straws,household,MC900413606.svg",
+    "filenameTags": [
+      "alcohols",
+      "beverages",
+      "cocktails",
+      "cold drinks",
+      "dining",
+      "food",
+      "garnishes",
+      "glasses",
+      "lemonades",
+      "stemware",
+      "straws",
+      "household"
+    ],
+    "index": 6729,
+    "gold": {
+      "primaryCategory": "food",
+      "canonicalTags": [
+        "alcohols",
+        "beverages",
+        "cocktails",
+        "cold drinks",
+        "dining"
+      ],
+      "iconGrade": 2,
+      "renderStatus": "ok",
+      "renderIssues": [],
+      "source": "silver-labels:filename-and-deterministic-probes"
+    }
+  }
+]
