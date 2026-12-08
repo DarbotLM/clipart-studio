@@ -108,6 +108,7 @@ description: Complete single-file documentation for the Clipart Studio SVG galle
         <a href="#evaluation">Evaluation SDK</a>
         <a href="#state">Shared state</a>
         <a href="#operations">Operations</a>
+        <a href="#security-campaign">Security campaign</a>
       </nav>
     </div>
   </header>
@@ -177,6 +178,52 @@ start eval-out\run-report.html</code></pre>
         <li>Publish <code>index.html</code> with GitHub Pages to make this wiki the public SDK entry point.</li>
       </ul>
       <div class="callout"><strong>Repository:</strong> <a href="https://github.com/dayour/clipart-studio">github.com/dayour/clipart-studio</a></div>
+    </section>
+    <section id="security-campaign">
+      <h2>Security and pull-request campaign</h2>
+      <p>Evidence recorded on 2026-12-08 for <a href="https://github.com/DarbotLM/clipart-studio/issues/1">issue #1</a>.
+        This is a point-in-time inventory, not a clean-security certification. The issue's earlier zero-alert snapshot could not be independently refreshed with the available access.</p>
+      <h3>Live inventory</h3>
+      <table>
+        <tr><th>Inventory</th><th>Observed result</th><th>Evidence / follow-up</th></tr>
+        <tr><td>Dependabot alerts</td><td>Unknown; API request blocked with HTTP 403 by the environment's DNS monitoring proxy.</td>
+          <td><a href="https://github.com/DarbotLM/clipart-studio/security/dependabot">Dependabot inventory</a>; owner must refresh with authorized access.</td></tr>
+        <tr><td>Code-scanning alerts</td><td>Unknown; API returned HTTP 403, “Resource not accessible by integration”.</td>
+          <td><a href="https://github.com/DarbotLM/clipart-studio/security/code-scanning">Code-scanning inventory</a>; a passing analysis does not establish zero open alerts.</td></tr>
+        <tr><td>Secret-scanning alerts</td><td>Unknown; repository API returned HTTP 403, “Resource not accessible by integration”. Organization-wide counts were not verified.</td>
+          <td><a href="https://github.com/DarbotLM/clipart-studio/security/secret-scanning">Secret-scanning inventory</a>; owner must refresh repository and organization inventories.</td></tr>
+        <tr><td>Open pull requests</td><td>1 total: this campaign's draft PR #2. Dependabot PRs: 0. Other pre-existing PRs: 0.</td>
+          <td><a href="https://github.com/DarbotLM/clipart-studio/pulls">PR inventory</a> returned one entry with a 100-entry page limit.</td></tr>
+        <tr><td>Campaign PR</td><td>Draft; mergeable state <code>clean</code>; no reviews or review threads at inventory time.</td>
+          <td><a href="https://github.com/DarbotLM/clipart-studio/pull/2">PR #2</a> requires review and current required checks before merge; no merge was attempted.</td></tr>
+        <tr><td>Workflow runs</td><td>2 returned: CodeQL completed successfully; the campaign agent run was in progress. No failed jobs were returned for the completed run.</td>
+          <td><a href="https://github.com/DarbotLM/clipart-studio/actions/runs/48180430366">Completed CodeQL run</a>;
+            <a href="https://github.com/DarbotLM/clipart-studio/actions/runs/48184280218">Campaign agent run</a>. These observations predate this documentation change.</td></tr>
+      </table>
+      <h3>Local validation</h3>
+      <p>Validated with Node.js <code>v24.22.1</code>. No package manifest, third-party runtime dependency, dedicated test/lint command,
+        or repository-defined Actions workflow was present. Existing scripts were used without installing dependencies or adding parallel automation.</p>
+      <table>
+        <tr><th>Command / check</th><th>Result</th></tr>
+        <tr><td><code>node --check build-index.js</code><br><code>node --check eval-pipeline.js</code></td><td>Both exited 0.</td></tr>
+        <tr><td><code>node build-index.js</code></td><td>Exited 0; 57,015 clips, 13,138 uncategorized (23.0%); regenerated index matched the tracked file byte-for-byte.</td></tr>
+        <tr><td>SVG availability</td><td>57,015 SVG files present; none were unresolved Git LFS pointers.</td></tr>
+        <tr><td><code>node eval-pipeline.js 120</code></td>
+          <td>Exited 0; run <code>offline-2026-12-08T23-26-21-082Z</code>; 120 assets, 3 agents, 360 turns, manifest complete, 120 render probes marked <code>ok</code>.
+            Category accuracy 1; render accuracy 1; tag precision 0.9668055555555555; tag recall 1; tag F1 0.9831226608290374;
+            icon mean absolute error 0; average confidence 0.7497222222222232.</td></tr>
+      </table>
+      <p>The five tracked evaluation state/report files were preserved byte-for-byte after validation to retain existing history.
+        The evaluation uses deterministic silver labels; its metrics do not independently validate model quality, browser rendering, or security.</p>
+      <h3>Outstanding owner actions</h3>
+      <p>Owner: <a href="https://github.com/dayour">@dayour</a>, the issue assignee. No alerts were dismissed, risks accepted, dependencies changed,
+        PRs merged, or protections bypassed. Restricted inventories remain blockers, not accepted risk.</p>
+      <ol>
+        <li>Refresh all restricted inventories; attach each actionable alert's direct link, severity, reachability, exploitability, and remediation owner to issue #1. Prioritize critical/high findings.</li>
+        <li>Remediate any findings, resolve any resulting dependency/compatibility conflicts, and rerun existing validation and required checks on the reviewed commit.</li>
+        <li>Review PR #2, resolve any remaining decisions or conflicts, and merge only after required approvals and passing checks, without bypassing protections.</li>
+        <li>Update issue #1 with current counts, commit/PR links, exact validation results, and any evidence-backed accepted risks before deciding whether it can be closed. This campaign is not complete while inventories remain unverified.</li>
+      </ol>
     </section>
   </main>
   <footer><div class="wrap">Clipart Studio SDK documentation. Generated as a single-file Jekyll-compatible wiki page.</div></footer>
